@@ -87,19 +87,19 @@ Hi there, I'm [Sarvesh Kumar Dwivedi](https://github.com/sarvesh4396)
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#6](https://github.com/sarvesh4396/context-pipe/pull/6) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
+1. 🎉 Merged PR [#2](https://github.com/sarvesh4396/regatta/pull/2) in [sarvesh4396/regatta](https://github.com/sarvesh4396/regatta)
 
-2. ❌ Closed PR [#4](https://github.com/sarvesh4396/context-pipe/pull/4) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
+2. 💪 Opened PR [#2](https://github.com/sarvesh4396/regatta/pull/2) in [sarvesh4396/regatta](https://github.com/sarvesh4396/regatta)
 
-3. ❌ Closed PR [#3](https://github.com/sarvesh4396/context-pipe/pull/3) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
+3. ❌ Closed PR [#6](https://github.com/sarvesh4396/context-pipe/pull/6) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
 
-4. ❌ Closed PR [#1](https://github.com/sarvesh4396/context-pipe/pull/1) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
+4. ❌ Closed PR [#4](https://github.com/sarvesh4396/context-pipe/pull/4) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
 
-5. ❌ Closed PR [#9](https://github.com/sarvesh4396/separate_history/pull/9) in [sarvesh4396/separate_history](https://github.com/sarvesh4396/separate_history)
+5. ❌ Closed PR [#3](https://github.com/sarvesh4396/context-pipe/pull/3) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
 
-6. ❌ Closed PR [#7](https://github.com/sarvesh4396/separate_history/pull/7) in [sarvesh4396/separate_history](https://github.com/sarvesh4396/separate_history)
+6. ❌ Closed PR [#1](https://github.com/sarvesh4396/context-pipe/pull/1) in [sarvesh4396/context-pipe](https://github.com/sarvesh4396/context-pipe)
 
-7. ❌ Closed PR [#8](https://github.com/sarvesh4396/separate_history/pull/8) in [sarvesh4396/separate_history](https://github.com/sarvesh4396/separate_history)
+7. ❌ Closed PR [#9](https://github.com/sarvesh4396/separate_history/pull/9) in [sarvesh4396/separate_history](https://github.com/sarvesh4396/separate_history)
 <!--END_SECTION:activity-->
 
 <!---
